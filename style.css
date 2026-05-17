@@ -1,0 +1,142 @@
+
+/* ===== GLOBAL ===== */
+body {
+    background: linear-gradient(135deg, #1e1e2f, #0f2027);
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+}
+.nav {
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.nav-pills .nav-link {
+    color: #ffffff;
+    margin: 0 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #00c6ff;
+    color: #000;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: #00c6ff;
+    color: #000;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+.lead {
+    text-align: center;
+    color: #cccccc;
+}
+
+
+.container .btn {
+    display: inline-block;
+    margin: 10px auto;
+}
+
+.card {
+    background-color: #2a2a40;
+    color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card h3,
+.card h4,
+.card h5 {
+    color: #00c6ff;
+}
+
+.card p {
+    color: #e0e0e0;
+}
+
+.list-group-item {
+    background-color: #2a2a40;
+    color: #ffffff;
+    border: none;
+}
+
+ul li {
+    color: #eaeaea;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #00c6ff;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 20px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0099cc;
+    transform: scale(1.05);
+}
+
+.btn-outline-primary {
+    border-color: #00c6ff;
+    color: #00c6ff;
+}
+
+.btn-outline-primary:hover {
+    background-color: #00c6ff;
+    color: black;
+}
+
+.card-img-top {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.d-flex .card {
+    height: 100%;
+}
+
+h3 {
+    color: #00c6ff;
+}
+
+hr {
+    border-color: #555;
+}
+
+.container {
+    margin-bottom: 30px;
+}
+
+.sticky-nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1e1e2f;
+    z-index: 1000;
+    padding: 10px 0;
+
+    transform: translateY(-100%);
+    transition: transform 0.3s ease;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+.sticky-nav.show {
+    transform: translateY(0);
+}
+
+body {
+    padding-top: 70px;
+}
